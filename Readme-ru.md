@@ -80,3 +80,19 @@ $ go run main.go
 Тариф 2: 0342.65 кВт
 ```
 
+
+----
+
+## Python-реализация и оболочка для ТВ
+
+В каталоге [`python/`](python/) лежит переписанная на Python версия протокола
+(`mercury200/`) и оболочка для телевизора (`tv/`) — в том числе запускаемая прямо на
+Android TV через Termux + Termux:GUI. Подробности: [python/README.md](python/README.md),
+про целевое железо — [python/docs/haier-32smart-tv-s2-pro.md](python/docs/haier-32smart-tv-s2-pro.md).
+
+```bash
+cd python
+pip install -r requirements.txt
+python -m mercury200 --simulate info
+python -m tv.main --headless --web 8000
+```

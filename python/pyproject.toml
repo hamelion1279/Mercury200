@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mercury200-tv"
+version = "0.3.0"
+description = "Mercury-200.02 meter protocol in Python plus a Python TV shell for Android TV"
+requires-python = ">=3.9"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+tv = ["pygame>=2.5"]
+termux = ["termuxgui>=0.1.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+mercury200 = "mercury200.cli:main"
+mercury-tv = "tv.main:main"
+
+[tool.setuptools]
+packages = ["mercury200", "tv", "tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

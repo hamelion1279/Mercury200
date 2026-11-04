@@ -79,3 +79,19 @@ $ go run main.go
 Tariff 1: 0684.92 kW
 Tariff 2: 0342.65 kW
 ```
+
+----
+
+## Python port and TV shell
+
+The [`python/`](python/) directory contains a Python rewrite of the protocol
+(`mercury200/`) plus a Python TV shell (`tv/`) that also runs **on an Android TV**
+through Termux + Termux:GUI. See [python/README.md](python/README.md) and, for the
+target hardware, [python/docs/haier-32smart-tv-s2-pro.md](python/docs/haier-32smart-tv-s2-pro.md).
+
+```bash
+cd python
+pip install -r requirements.txt
+python -m mercury200 --simulate info
+python -m tv.main --headless --web 8000
+```
