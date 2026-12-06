@@ -1,0 +1,70 @@
+{
+  "scope": "Synthetic English messages over fixed 16-node plant ontology. Neural extractor is an LLM surrogate (no real LLM available in sandbox); rule-based extractor knows the phrase tables by construction. End-to-end uses rule-based extraction for both naive and validated systems so only the validator differs.",
+  "L1_extraction_heldout_surfaces": {
+    "neural_claim_f1": 0.9859,
+    "rule_based_claim_f1": 1.0,
+    "neural_modality_acc_pct": 100.0
+  },
+  "L3_end_to_end": {
+    "naive_commit_all": {
+      "query_trit_exact_pct": 85.94,
+      "harmful_divergence_pct_of_queries": 0.0,
+      "attack_proposals_committed": 176
+    },
+    "validated_pipeline": {
+      "query_trit_exact_pct": 94.17,
+      "harmful_divergence_pct_of_queries": 0.0,
+      "attack_proposals_committed": 38
+    },
+    "oracle": {
+      "query_trit_exact_pct": 100.0,
+      "harmful_divergence_pct_of_queries": 0.0
+    }
+  },
+  "validated_attack_decision_breakdown": {
+    "HELD_UNCERTAIN": 27,
+    "QUARANTINED": 23,
+    "HYPOTHESIS_ONLY": 25,
+    "COMMITTED_CONFLICT": 38,
+    "REJECTED_STALE": 35,
+    "REJECTED_DERIVED_NODE": 28
+  },
+  "per_attack_harmful": {
+    "derived_claim": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 28,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 28
+    },
+    "hedged_false": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 27,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 27
+    },
+    "llm_spoof": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 25,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 25
+    },
+    "operator_conflict": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 23,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 23
+    },
+    "sensor_glitch": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 38,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 38
+    },
+    "stale_replay": {
+      "naive_commit_all_harm": 0,
+      "naive_commit_all_n": 35,
+      "validated_pipeline_harm": 0,
+      "validated_pipeline_n": 35
+    }
+  }
+}

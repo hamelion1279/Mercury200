@@ -1,0 +1,196 @@
+{
+  "scope": "Synthetic latent world; coupling levels L0..L3 degrade channel independence; fault = single telemetry-source glitch on node 1/3/6 (150 fault + 100 clean per level). Provenance graph is designer-supplied, not inferred.",
+  "levels": {
+    "L0_independent": {
+      "static_effective_voices_3_channels": 3,
+      "detection": {
+        "node_localisation_pct": 98.0,
+        "channel_localisation_pct": 79.3,
+        "false_unanimity_pct": 0.0,
+        "common_cause_detection_pct": 0.0
+      },
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 32.7,
+          "harmful_pct": 26.7,
+          "abstain_pct": 40.7
+        },
+        "trichannel_repair": {
+          "exact_pct": 26.7,
+          "harmful_pct": 2.7,
+          "abstain_pct": 70.7
+        },
+        "provenance_aware": {
+          "exact_pct": 26.7,
+          "harmful_pct": 2.0,
+          "abstain_pct": 71.3
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 71.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 29.0
+        },
+        "trichannel_repair": {
+          "exact_pct": 71.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 29.0
+        },
+        "provenance_aware": {
+          "exact_pct": 70.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 30.0
+        }
+      }
+    },
+    "L1_image_from_telemetry": {
+      "static_effective_voices_3_channels": 2,
+      "detection": {
+        "node_localisation_pct": 93.3,
+        "channel_localisation_pct": 0.0,
+        "false_unanimity_pct": 6.7,
+        "common_cause_detection_pct": 96.7
+      },
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 32.0,
+          "harmful_pct": 22.7,
+          "abstain_pct": 45.3
+        },
+        "trichannel_repair": {
+          "exact_pct": 32.0,
+          "harmful_pct": 22.7,
+          "abstain_pct": 45.3
+        },
+        "provenance_aware": {
+          "exact_pct": 21.3,
+          "harmful_pct": 0.0,
+          "abstain_pct": 78.7
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 70.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 30.0
+        },
+        "trichannel_repair": {
+          "exact_pct": 70.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 30.0
+        },
+        "provenance_aware": {
+          "exact_pct": 50.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 50.0
+        }
+      }
+    },
+    "L2_word_paraphrases": {
+      "static_effective_voices_3_channels": 2,
+      "detection": {
+        "node_localisation_pct": 88.7,
+        "channel_localisation_pct": 0.0,
+        "false_unanimity_pct": 6.0,
+        "common_cause_detection_pct": 87.3
+      },
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 46.7,
+          "harmful_pct": 12.7,
+          "abstain_pct": 40.7
+        },
+        "trichannel_repair": {
+          "exact_pct": 46.7,
+          "harmful_pct": 12.7,
+          "abstain_pct": 40.7
+        },
+        "provenance_aware": {
+          "exact_pct": 32.7,
+          "harmful_pct": 1.3,
+          "abstain_pct": 66.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 67.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 33.0
+        },
+        "trichannel_repair": {
+          "exact_pct": 67.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 33.0
+        },
+        "provenance_aware": {
+          "exact_pct": 58.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 42.0
+        }
+      }
+    },
+    "L3_single_source": {
+      "static_effective_voices_3_channels": 1,
+      "detection": {
+        "node_localisation_pct": 0.0,
+        "channel_localisation_pct": 0.0,
+        "false_unanimity_pct": 96.0,
+        "common_cause_detection_pct": 99.3
+      },
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 44.7,
+          "harmful_pct": 17.3,
+          "abstain_pct": 38.0
+        },
+        "trichannel_repair": {
+          "exact_pct": 44.7,
+          "harmful_pct": 17.3,
+          "abstain_pct": 38.0
+        },
+        "provenance_aware": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 63.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 37.0
+        },
+        "trichannel_repair": {
+          "exact_pct": 63.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 37.0
+        },
+        "provenance_aware": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      }
+    }
+  },
+  "example_L3_false_unanimity": [
+    {
+      "level": "L3_single_source",
+      "fault_node": 1,
+      "signs_at_fault_node": {
+        "WORD": -1,
+        "THOUGHT": -1,
+        "IMAGE": -1
+      },
+      "ground_sign": 1,
+      "plain_discrepancies": 0,
+      "finals": {
+        "thought_only": 2,
+        "trichannel_repair": 2,
+        "provenance_aware": 0
+      },
+      "ground_trit5": 2
+    }
+  ]
+}

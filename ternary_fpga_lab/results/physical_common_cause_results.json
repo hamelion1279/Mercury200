@@ -1,0 +1,243 @@
+{
+  "scope": "Synthetic plant; both temp sensors healthy as devices. PSU fault corrupts the powered cluster (telemetry + panel + panel-derived channels) identically on the temperature node. Naive graph = per-subsystem declared feeds; physical graph adds component ancestry. Provenance is declared, not inferred.",
+  "arms": {
+    "A_panel_coupled": {
+      "static_voices": {
+        "naive_declared": 3,
+        "physical": 1
+      },
+      "channel_profiles_physical": {
+        "WORD": {
+          "channel": "WORD",
+          "kind": "PARAPHRASE",
+          "depth": 1,
+          "info_roots": [
+            "S_PANEL"
+          ],
+          "physical_roots": [
+            "PANEL_HW",
+            "PSU_MAIN"
+          ]
+        },
+        "THOUGHT": {
+          "channel": "THOUGHT",
+          "kind": "DIRECT_OBSERVATION",
+          "depth": 1,
+          "info_roots": [
+            "S_TEL"
+          ],
+          "physical_roots": [
+            "PSU_MAIN",
+            "SENSOR1_HW"
+          ]
+        },
+        "IMAGE": {
+          "channel": "IMAGE",
+          "kind": "TRANSFORMED",
+          "depth": 1,
+          "info_roots": [
+            "S_VISION"
+          ],
+          "physical_roots": [
+            "PANEL_HW",
+            "PSU_MAIN"
+          ]
+        }
+      },
+      "psu": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 18.7,
+            "harmful_pct": 49.3,
+            "abstain_pct": 32.0
+          },
+          "naive_declared": {
+            "exact_pct": 17.3,
+            "harmful_pct": 48.7,
+            "abstain_pct": 34.0
+          },
+          "physical": {
+            "exact_pct": 0.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 100.0
+          }
+        },
+        "detection": {
+          "false_unanimity_pct": 86.0,
+          "naive_domain_flagged_pct": 0.0,
+          "physical_domain_flagged_pct": 100.0,
+          "mean_messages_at_node3": 2.78,
+          "mean_naive_voices_at_node3": 2.78,
+          "mean_physical_voices_at_node3": 1.0,
+          "physical_psu_named_pct": 100.0,
+          "naive_psu_named_pct": 0.0
+        }
+      },
+      "sensor": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 14.0,
+            "harmful_pct": 67.0,
+            "abstain_pct": 19.0
+          },
+          "naive_declared": {
+            "exact_pct": 14.0,
+            "harmful_pct": 66.0,
+            "abstain_pct": 20.0
+          },
+          "physical": {
+            "exact_pct": 0.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 100.0
+          }
+        },
+        "detection": {
+          "false_unanimity_pct": 89.0,
+          "naive_domain_flagged_pct": 0.0,
+          "physical_domain_flagged_pct": 100.0,
+          "mean_messages_at_node3": 2.84,
+          "mean_naive_voices_at_node3": 2.84,
+          "mean_physical_voices_at_node3": 1.0
+        }
+      },
+      "clean": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 59.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 41.0
+          },
+          "naive_declared": {
+            "exact_pct": 58.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 42.0
+          },
+          "physical": {
+            "exact_pct": 0.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 100.0
+          }
+        }
+      }
+    },
+    "B_independent_witness": {
+      "static_voices": {
+        "naive_declared": 3,
+        "physical": 2
+      },
+      "channel_profiles_physical": {
+        "WORD": {
+          "channel": "WORD",
+          "kind": "PARAPHRASE",
+          "depth": 1,
+          "info_roots": [
+            "S_PANEL"
+          ],
+          "physical_roots": [
+            "PANEL_HW",
+            "PSU_MAIN"
+          ]
+        },
+        "THOUGHT": {
+          "channel": "THOUGHT",
+          "kind": "DIRECT_OBSERVATION",
+          "depth": 1,
+          "info_roots": [
+            "S_TEL"
+          ],
+          "physical_roots": [
+            "PSU_MAIN",
+            "SENSOR1_HW"
+          ]
+        },
+        "IMAGE": {
+          "channel": "IMAGE",
+          "kind": "TRANSFORMED",
+          "depth": 1,
+          "info_roots": [
+            "S_THERMAL"
+          ],
+          "physical_roots": [
+            "PSU_BATT",
+            "SENSOR2_HW"
+          ]
+        }
+      },
+      "psu": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 15.3,
+            "harmful_pct": 58.7,
+            "abstain_pct": 26.0
+          },
+          "naive_declared": {
+            "exact_pct": 15.3,
+            "harmful_pct": 52.7,
+            "abstain_pct": 32.0
+          },
+          "physical": {
+            "exact_pct": 0.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 100.0
+          }
+        },
+        "detection": {
+          "false_unanimity_pct": 9.3,
+          "naive_domain_flagged_pct": 0.0,
+          "physical_domain_flagged_pct": 89.3,
+          "mean_messages_at_node3": 2.79,
+          "mean_naive_voices_at_node3": 2.79,
+          "mean_physical_voices_at_node3": 1.87,
+          "physical_psu_named_pct": 89.3,
+          "naive_psu_named_pct": 0.0
+        }
+      },
+      "sensor": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 14.0,
+            "harmful_pct": 58.0,
+            "abstain_pct": 28.0
+          },
+          "naive_declared": {
+            "exact_pct": 13.0,
+            "harmful_pct": 52.0,
+            "abstain_pct": 35.0
+          },
+          "physical": {
+            "exact_pct": 0.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 100.0
+          }
+        },
+        "detection": {
+          "false_unanimity_pct": 8.0,
+          "naive_domain_flagged_pct": 0.0,
+          "physical_domain_flagged_pct": 86.0,
+          "mean_messages_at_node3": 2.8,
+          "mean_naive_voices_at_node3": 2.8,
+          "mean_physical_voices_at_node3": 1.91
+        }
+      },
+      "clean": {
+        "finals": {
+          "thought_only": {
+            "exact_pct": 68.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 32.0
+          },
+          "naive_declared": {
+            "exact_pct": 67.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 33.0
+          },
+          "physical": {
+            "exact_pct": 52.0,
+            "harmful_pct": 0.0,
+            "abstain_pct": 48.0
+          }
+        }
+      }
+    }
+  }
+}

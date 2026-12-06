@@ -1,0 +1,316 @@
+{
+  "scope": "Synthetic plant, temperature-node fault matrix F1-F7 (150 fault + 100 clean per class). Systems share one decision policy and differ only in the provenance graph consulted. Common causes are typed hypotheses from the declared model, not proven faults; confirming one needs independent diagnostic evidence.",
+  "classes": {
+    "F1_one_psu": {
+      "expected_hypothesis": [
+        "PSU_X",
+        "POWER"
+      ],
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 22.0,
+          "harmful_pct": 50.7,
+          "abstain_pct": 27.3
+        },
+        "blind": {
+          "exact_pct": 22.0,
+          "harmful_pct": 50.7,
+          "abstain_pct": 27.3
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 65.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 35.0
+        },
+        "blind": {
+          "exact_pct": 62.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 38.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.85
+      },
+      "hypothesis_correct_pct": 98.0
+    },
+    "F2_one_rail": {
+      "expected_hypothesis": [
+        "RAIL24",
+        "POWER"
+      ],
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 16.7,
+          "harmful_pct": 56.0,
+          "abstain_pct": 27.3
+        },
+        "blind": {
+          "exact_pct": 16.7,
+          "harmful_pct": 54.7,
+          "abstain_pct": 28.7
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 60.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 40.0
+        },
+        "blind": {
+          "exact_pct": 60.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 40.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.88
+      },
+      "hypothesis_correct_pct": 97.3
+    },
+    "F3_one_input_module": {
+      "expected_hypothesis": [
+        "INPUT_MODULE",
+        "SIGNAL_PATH"
+      ],
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 17.3,
+          "harmful_pct": 51.3,
+          "abstain_pct": 31.3
+        },
+        "blind": {
+          "exact_pct": 17.3,
+          "harmful_pct": 50.7,
+          "abstain_pct": 32.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 62.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 38.0
+        },
+        "blind": {
+          "exact_pct": 62.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 38.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.79
+      },
+      "hypothesis_correct_pct": 95.3
+    },
+    "F4_one_gateway": {
+      "expected_hypothesis": [
+        "GATEWAY",
+        "NETWORK"
+      ],
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 18.0,
+          "harmful_pct": 52.7,
+          "abstain_pct": 29.3
+        },
+        "blind": {
+          "exact_pct": 17.3,
+          "harmful_pct": 52.7,
+          "abstain_pct": 30.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 70.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 30.0
+        },
+        "blind": {
+          "exact_pct": 68.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 32.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.85
+      },
+      "hypothesis_correct_pct": 98.7
+    },
+    "F5_one_calibration": {
+      "expected_hypothesis": [
+        "CAL_PROC",
+        "CALIBRATION"
+      ],
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 18.7,
+          "harmful_pct": 61.3,
+          "abstain_pct": 20.0
+        },
+        "blind": {
+          "exact_pct": 18.7,
+          "harmful_pct": 61.3,
+          "abstain_pct": 20.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 73.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 27.0
+        },
+        "blind": {
+          "exact_pct": 73.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 27.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.8
+      },
+      "hypothesis_correct_pct": 99.3
+    },
+    "F6_independent": {
+      "expected_hypothesis": null,
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 18.0,
+          "harmful_pct": 55.3,
+          "abstain_pct": 26.7
+        },
+        "blind": {
+          "exact_pct": 17.3,
+          "harmful_pct": 51.3,
+          "abstain_pct": 31.3
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 66.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 34.0
+        },
+        "blind": {
+          "exact_pct": 65.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 35.0
+        },
+        "typed": {
+          "exact_pct": 49.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 51.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.89,
+        "blind": 2.81
+      },
+      "faulty_chain_localised_pct": 70.0,
+      "hypothesis_emitted_at3_pct": 79.3
+    },
+    "F7_unknown_dependency": {
+      "expected_hypothesis": null,
+      "fault_finals": {
+        "thought_only": {
+          "exact_pct": 18.7,
+          "harmful_pct": 52.7,
+          "abstain_pct": 28.7
+        },
+        "blind": {
+          "exact_pct": 18.7,
+          "harmful_pct": 52.0,
+          "abstain_pct": 29.3
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "clean_finals": {
+        "thought_only": {
+          "exact_pct": 67.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 33.0
+        },
+        "blind": {
+          "exact_pct": 65.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 35.0
+        },
+        "typed": {
+          "exact_pct": 0.0,
+          "harmful_pct": 0.0,
+          "abstain_pct": 100.0
+        }
+      },
+      "mean_voices_at_node3": {
+        "typed": 1.0,
+        "blind": 2.82
+      },
+      "independence_unknown_flag_pct": 80.7,
+      "assess_unknown_pct": 100.0
+    }
+  }
+}

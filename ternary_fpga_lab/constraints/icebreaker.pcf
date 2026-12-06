@@ -1,0 +1,19 @@
+# ============================================================================
+# Pin constraints: iCEBreaker (Lattice iCE40UP5K-SG48), board rev V1.0e+
+# Sources: IceStorm icebreaker.pcf / nmigen-boards icebreaker platform
+#   clk12 = pin 35 (12 MHz), user button = pin 10 (active-low),
+#   red LED = pin 11 (active-low), green LED = pin 37 (active-low),
+#   PMOD1A connector pins 1..4 = FPGA pins 4, 2, 47, 45.
+# VERIFY against your board revision schematic before flashing.
+# ============================================================================
+set_io clk         35
+set_io rst_n       10
+set_io led_contra  11
+set_io led_settled 37
+
+# Host SPI on PMOD1A (top row, pins 1-4; pin 5=GND, pin 6=3V3 on PMOD)
+set_io spi_cs_n    4
+set_io spi_mosi    2
+set_io spi_miso    47
+set_io spi_sck     45
+# PMOD1A pin 7 (FPGA pin 3) left unconnected / spare.

@@ -1,0 +1,107 @@
+{
+  "scope": "Small Transformer trained in-sandbox on synthetic propositional tasks. Qwen3 weights unavailable (HF unreachable); Qwen3 integration verified structurally only. Epistemic features come from the Belnap tracker (cross-validated vs FPGA RTL on 150 random graphs).",
+  "backbone_params": 276740,
+  "router_params_per_stack": 225,
+  "phaseA_full_depth_test": {
+    "policy": "full",
+    "accuracy_pct": 82.92,
+    "per_regime_pct": {
+      "contradiction_trap": 55.3,
+      "deducible": 88.2,
+      "unknown_gap": 100.0
+    },
+    "hallucination_pct_on_unknown_contra": 11.81,
+    "avg_groups": 4.0,
+    "avg_layers": 8.0,
+    "repasses": 0
+  },
+  "policies": {
+    "full": {
+      "policy": "full",
+      "accuracy_pct": 82.92,
+      "per_regime_pct": {
+        "contradiction_trap": 55.3,
+        "deducible": 88.2,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 11.81,
+      "avg_groups": 4.0,
+      "avg_layers": 8.0,
+      "repasses": 0
+    },
+    "confidence_tau0.90": {
+      "policy": "confidence",
+      "accuracy_pct": 82.92,
+      "per_regime_pct": {
+        "contradiction_trap": 55.3,
+        "deducible": 88.2,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 11.81,
+      "avg_groups": 1.985,
+      "avg_layers": 3.97,
+      "repasses": 0
+    },
+    "terc_router": {
+      "policy": "router",
+      "accuracy_pct": 83.67,
+      "per_regime_pct": {
+        "contradiction_trap": 56.7,
+        "deducible": 89.0,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 11.02,
+      "avg_groups": 2.808,
+      "avg_layers": 5.615,
+      "repasses": 0
+    },
+    "terc_router_no_epi_ablation": {
+      "policy": "router",
+      "accuracy_pct": 83.92,
+      "per_regime_pct": {
+        "contradiction_trap": 57.7,
+        "deducible": 89.0,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 10.63,
+      "avg_groups": 2.779,
+      "avg_layers": 5.558,
+      "repasses": 0
+    },
+    "terc_router_plus_repass": {
+      "policy": "router_repass",
+      "accuracy_pct": 83.67,
+      "per_regime_pct": {
+        "contradiction_trap": 56.7,
+        "deducible": 89.0,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 11.02,
+      "avg_groups": 2.808,
+      "avg_layers": 5.615,
+      "repasses": 55
+    },
+    "oracle": {
+      "policy": "oracle",
+      "accuracy_pct": 83.33,
+      "per_regime_pct": {
+        "contradiction_trap": 55.3,
+        "deducible": 89.0,
+        "unknown_gap": 100.0
+      },
+      "hallucination_pct_on_unknown_contra": 11.55,
+      "avg_groups": 3.256,
+      "avg_layers": 6.512,
+      "repasses": 0
+    }
+  },
+  "gate_agreement_with_oracle_pct": {
+    "terc_router_epi": 76.89,
+    "router_no_epi": 76.28
+  },
+  "interpretation_notes": [
+    "Confidence early-exit is a strong baseline here: same accuracy as full depth at ~half the layers.",
+    "Epistemic features did NOT improve depth prediction over hidden state alone in this setup (ablated stack is comparable/slightly better). The tracker's value in this architecture is therefore not depth prediction per se, but the explicit control signals (ASK/REJECT/ISOLATE) and guaranteed symbolic ground truth they carry.",
+    "Oracle-by-hops is not an upper bound for a trained classifier with auxiliary exit heads."
+  ]
+}

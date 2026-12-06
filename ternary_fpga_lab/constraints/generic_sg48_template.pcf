@@ -1,0 +1,14 @@
+# ============================================================================
+# TEMPLATE ONLY — no real pin numbers. Copy, fill in pins for YOUR SG48 board
+# from its schematic, then pass to nextpnr-ice40 --pcf <your>.pcf.
+# Do NOT flash a bitstream built with guessed pins: wrong output pins can
+# contend with board peripherals (flash, USB bridge, LEDs).
+# ============================================================================
+# set_io clk         <PIN>   # board oscillator; tell nextpnr with --freq <MHz>
+# set_io rst_n       <PIN>   # active-low button / reset input
+# set_io led_contra  <PIN>   # set INVERT_LEDS in terc16_ice40_top to match board
+# set_io led_settled <PIN>
+# set_io spi_cs_n    <PIN>   # host SPI, 3.3 V LVCMOS only
+# set_io spi_mosi    <PIN>
+# set_io spi_miso    <PIN>
+# set_io spi_sck     <PIN>   # keep away from configuration flash SPI pins

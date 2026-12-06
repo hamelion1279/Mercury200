@@ -1,0 +1,41 @@
+{
+  "scope": "Synthetic stage-11 world. DECISION_ACCURACY is computed over ALL registered decisions (decided determinations), never over the certified subset alone. Certificates are immutable; restoration always issues a new certificate.",
+  "summary": {
+    "phaseA_metric_split": {
+      "v1_drifted": {
+        "DECISION_ACCURACY_all_pct": 53.3,
+        "CERTIFICATION_COVERAGE_pct": 78.0,
+        "CERTIFIED_DECISION_ACCURACY_pct": 54.3
+      },
+      "v12_reconciled": {
+        "DECISION_ACCURACY_all_pct": 53.3,
+        "CERTIFICATION_COVERAGE_pct": 0.0,
+        "CERTIFIED_DECISION_ACCURACY_pct": 0.0
+      }
+    },
+    "phaseA_fate_of_v1_certified": {
+      "invalidated_wrong": 64,
+      "invalidated_right_stale": 131
+    },
+    "INVALIDATION_PRECISION_full_reconciliation_pct": 100.0,
+    "replay_at_v1_matches_issued_pct": 100.0,
+    "journal_restart_identical": true,
+    "restored_after_rollback_pct": 100.0,
+    "certificate_census_after_full_cycle": {
+      "issued_total": 390,
+      "revoked_total": 195,
+      "active_at_end": 195
+    },
+    "phaseB_single_edge_probe": {
+      "certified_before": 195,
+      "invalidated_by_one_edge": 195,
+      "INVALIDATION_PRECISION_probe_pct": 0.0,
+      "recertified_on_unrelated_change_pct": 100.0
+    },
+    "phaseC_policy_change": {
+      "certified_before_policy_change": 195,
+      "invalidated_by_policy_alone": 195,
+      "usable_certificates_after": 0
+    }
+  }
+}

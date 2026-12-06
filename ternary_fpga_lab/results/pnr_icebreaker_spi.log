@@ -1,0 +1,313 @@
+Info: constrained 'clk' to bel 'X12/Y31/io1'
+Info: constrained 'rst_n' to bel 'X16/Y0/io0'
+Info: constrained 'led_contra' to bel 'X17/Y0/io0'
+Info: constrained 'led_settled' to bel 'X13/Y31/io0'
+Info: constrained 'spi_cs_n' to bel 'X9/Y0/io0'
+Info: constrained 'spi_mosi' to bel 'X8/Y0/io0'
+Info: constrained 'spi_miso' to bel 'X6/Y0/io0'
+Info: constrained 'spi_sck' to bel 'X7/Y0/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     1032 LCs used as LUT4 only
+Info:       99 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:       80 LCs used as DFF only
+Info: Packing carries..
+Info:        2 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        2 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 183)
+Info: promoting rst_n_SB_LUT4_I3_O_SB_DFFS_S_Q_SB_DFFS_D_Q[0] [reset] (fanout 97)
+Info: promoting u_spi.core_cmd_strobe_SB_LUT4_I0_O_SB_LUT4_I3_O[2] [reset] (fanout 60)
+Info: Constraining chains...
+Info:       14 LCs used to legalise carry chains.
+Info: Checksum: 0xf1726783
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1227/   5280    23%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	               SB_IO:       8/     39    20%
+Info: 	               SB_GB:       3/      8    37%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+
+Info: Placed 8 cells based on constraints.
+Info: Creating initial analytic placement for 1182 cells, random placement wirelen = 31396.
+Info:     at initial placer iter 0, wirelen = 69
+Info:     at initial placer iter 1, wirelen = 69
+Info:     at initial placer iter 2, wirelen = 69
+Info:     at initial placer iter 3, wirelen = 69
+Info: Running main analytical placer, max placement attempts per cell = 192200.
+Info:     at iteration #1, type ALL: wirelen solved = 69, spread = 7840, legal = 8039; time = 0.04s
+Info:     at iteration #2, type ALL: wirelen solved = 237, spread = 5574, legal = 5718; time = 0.04s
+Info:     at iteration #3, type ALL: wirelen solved = 257, spread = 5335, legal = 5544; time = 0.04s
+Info:     at iteration #4, type ALL: wirelen solved = 668, spread = 5111, legal = 5202; time = 0.04s
+Info:     at iteration #5, type ALL: wirelen solved = 825, spread = 4897, legal = 5124; time = 0.04s
+Info:     at iteration #6, type ALL: wirelen solved = 942, spread = 4824, legal = 4967; time = 0.04s
+Info:     at iteration #7, type ALL: wirelen solved = 1061, spread = 4584, legal = 4676; time = 0.04s
+Info:     at iteration #8, type ALL: wirelen solved = 1198, spread = 4383, legal = 4539; time = 0.04s
+Info:     at iteration #9, type ALL: wirelen solved = 1340, spread = 4405, legal = 4533; time = 0.04s
+Info:     at iteration #10, type ALL: wirelen solved = 1566, spread = 4789, legal = 4809; time = 0.04s
+Info:     at iteration #11, type ALL: wirelen solved = 1837, spread = 4685, legal = 4775; time = 0.04s
+Info:     at iteration #12, type ALL: wirelen solved = 1934, spread = 4611, legal = 4695; time = 0.04s
+Info:     at iteration #13, type ALL: wirelen solved = 2101, spread = 4327, legal = 4687; time = 0.04s
+Info:     at iteration #14, type ALL: wirelen solved = 2146, spread = 4652, legal = 4923; time = 0.04s
+Info: HeAP Placer Time: 0.76s
+Info:   of which solving equations: 0.62s
+Info:   of which spreading cells: 0.04s
+Info:   of which strict legalisation: 0.02s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1108, wirelen = 4533
+Info:   at iteration #5: temp = 0.000000, timing cost = 1098, wirelen = 3938
+Info:   at iteration #10: temp = 0.000000, timing cost = 1081, wirelen = 3760
+Info:   at iteration #15: temp = 0.000000, timing cost = 1124, wirelen = 3638
+Info:   at iteration #20: temp = 0.000000, timing cost = 1124, wirelen = 3513
+Info:   at iteration #25: temp = 0.000000, timing cost = 1122, wirelen = 3486
+Info:   at iteration #26: temp = 0.000000, timing cost = 1122, wirelen = 3479 
+Info: SA placement time 1.43s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 17.44 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 5.41 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 4.50 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 18.59 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 3 endpoint(s)
+Info:          + represents [1,3) endpoint(s)
+Info: [ 26006,  28681) |***+
+Info: [ 28681,  31356) | 
+Info: [ 31356,  34031) | 
+Info: [ 34031,  36706) | 
+Info: [ 36706,  39381) |**+
+Info: [ 39381,  42056) |**+
+Info: [ 42056,  44731) |***+
+Info: [ 44731,  47406) |*+
+Info: [ 47406,  50081) |*****+
+Info: [ 50081,  52756) |****+
+Info: [ 52756,  55431) |*+
+Info: [ 55431,  58106) |*+
+Info: [ 58106,  60781) |******+
+Info: [ 60781,  63456) |**********+
+Info: [ 63456,  66131) |****************************************+
+Info: [ 66131,  68806) |**************+
+Info: [ 68806,  71481) |*****************+
+Info: [ 71481,  74156) |***************************+
+Info: [ 74156,  76831) |*********************+
+Info: [ 76831,  79506) |************************************************************ 
+Info: Checksum: 0xf8b4887c
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 4062 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      131        868 |  131   868 |      3281|       0.24       0.24|
+Info:       2000 |      435       1564 |  304   696 |      2677|       0.18       0.42|
+Info:       3000 |      772       2218 |  337   654 |      2116|       0.20       0.62|
+Info:       4000 |     1067       2916 |  295   698 |      1502|       0.22       0.84|
+Info:       5000 |     1465       3516 |  398   600 |      1053|       0.28       1.12|
+Info:       6000 |     1906       4074 |  441   558 |       664|       0.30       1.42|
+Info:       7000 |     2361       4609 |  455   535 |       314|       0.34       1.76|
+Info:       7760 |     2635       5084 |  274   475 |         0|       0.28       2.03|
+Info: Routing complete.
+Info: Router1 time 2.03s
+Info: Checksum: 0x9262aacd
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.18  1.18 Source u_spi.u_core.rule_ram.0.0_RAM.RDATA_14
+Info:    routing  3.49  4.67 Net u_spi.u_core.rule_ram.0.0_RDATA_14[1] (6,7) -> (11,6)
+Info:                          Sink u_spi.u_core.rule_ram.0.0_RDATA_6_SB_LUT4_O_2_I3_SB_LUT4_O_I2_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  5.55 Source u_spi.u_core.rule_ram.0.0_RDATA_6_SB_LUT4_O_2_I3_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:    routing  1.76  7.31 Net u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_O_I3_SB_LUT4_O_I3[0] (11,6) -> (10,7)
+Info:                          Sink u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_2_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ternary_fpga_lab/rtl/terc16_bram_core.v:110.25-110.96
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:8.8-8.10
+Info:      logic  1.21  8.51 Source u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_2_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  10.27 Net u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_2_O[3] (10,7) -> (9,6)
+Info:                          Sink u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_1_O_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  11.15 Source u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_1_O_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  12.91 Net u_spi.u_core.rule_ram.0.0_RDATA_1_SB_LUT4_I3_1_O_SB_LUT4_I3_O[3] (9,6) -> (10,6)
+Info:                          Sink u_spi.u_core.rule_ram.0.0_RDATA_6_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  13.78 Source u_spi.u_core.rule_ram.0.0_RDATA_6_SB_LUT4_O_LC.O
+Info:    routing  1.76  15.54 Net u_spi.flat_states_SB_DFFESR_Q_20_D_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I2_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_I0_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I1[1] (10,6) -> (11,7)
+Info:                          Sink u_spi.u_core.rule_ram.0.0_RDATA_13_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  16.42 Source u_spi.u_core.rule_ram.0.0_RDATA_13_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  2.30  18.72 Net u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1[2] (11,7) -> (13,7)
+Info:                          Sink u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I1
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  19.95 Source u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  21.71 Net u_spi.flat_states_SB_DFFESR_Q_17_D_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_O_2_I3_SB_LUT4_I0_O[0] (13,7) -> (14,6)
+Info:                          Sink u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  22.59 Source u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_LC.O
+Info:    routing  2.95  25.54 Net u_spi.flat_states_SB_DFFESR_Q_30_D_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O[3] (14,6) -> (14,2)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  26.41 Source u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  28.17 Net u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_I3[2] (14,2) -> (14,2)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  29.05 Source u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0_SB_LUT4_O_LC.O
+Info:    routing  1.76  30.81 Net u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I0[2] (14,2) -> (15,1)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_LC.I1
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  32.04 Source u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  33.80 Net u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I3[2] (15,1) -> (15,1)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  35.01 Source u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  36.77 Net u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_I3[2] (15,1) -> (14,1)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  37.64 Source u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  39.40 Net u_spi.u_core.wave_changed_SB_LUT4_I1_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I3_O[3] (14,1) -> (14,2)
+Info:                          Sink u_spi.u_core.wave_changed_SB_LUT4_I1_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  40.28 Source u_spi.u_core.wave_changed_SB_LUT4_I1_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  42.04 Net u_spi.u_core.wave_changed_SB_LUT4_I1_I3_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O[0] (14,2) -> (13,2)
+Info:                          Sink u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I2_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.28  43.32 Source u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I2_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  2.95  46.27 Net u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_1_I2_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_I3_O[3] (13,2) -> (13,6)
+Info:                          Sink u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  47.15 Source u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  3.60  50.75 Net u_spi.flat_states_SB_DFFESR_Q_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_I3_O[2] (13,6) -> (10,12)
+Info:                          Sink u_spi.core_cmd_strobe_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  51.62 Source u_spi.core_cmd_strobe_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  53.38 Net u_spi.core_cmd_strobe_SB_LUT4_I0_O_SB_LUT4_I3_O[3] (10,12) -> (10,13)
+Info:                          Sink u_spi.u_core.busy_SB_DFFESS_Q_E_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  54.26 Source u_spi.u_core.busy_SB_DFFESS_Q_E_SB_LUT4_O_LC.O
+Info:    routing  3.43  57.69 Net u_spi.u_core.busy_SB_DFFESS_Q_E (10,13) -> (10,13)
+Info:                          Sink u_spi.u_core.busy_SB_DFFESS_Q_DFFLC.CEN
+Info:      setup  0.10  57.79 Source u_spi.u_core.busy_SB_DFFESS_Q_DFFLC.CEN
+Info: 17.92 ns logic, 39.86 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source spi_cs_n$sb_io.D_IN_0
+Info:    routing  2.95  2.95 Net spi_cs_n$SB_IO_IN (9,0) -> (7,1)
+Info:                          Sink spi_cs_n_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               ternary_fpga_lab/rtl/terc16_spi.v:28.24-28.32
+Info:      logic  0.87  3.83 Source spi_cs_n_SB_LUT4_I3_LC.O
+Info:    routing  1.76  5.59 Net spi_cs_n_SB_LUT4_I3_O (7,1) -> (6,0)
+Info:                          Sink spi_miso$sb_io.OUTPUT_ENABLE
+Info: 0.87 ns logic, 4.71 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source rst_n$sb_io.D_IN_0
+Info:    routing  1.76  1.76 Net rst_n$SB_IO_IN (16,0) -> (16,1)
+Info:                          Sink rst_n_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               ternary_fpga_lab/rtl/terc16_ice40_top.v:23.17-23.22
+Info:      logic  0.87  2.63 Source rst_n_SB_LUT4_I3_LC.O
+Info:    routing  2.92  5.56 Net rst_n_SB_LUT4_I3_O (16,1) -> (16,1)
+Info:                          Sink rst_n_SB_LUT4_I3_O_SB_DFFS_S_DFFLC.SR
+Info:      setup  0.10  5.66 Source rst_n_SB_LUT4_I3_O_SB_DFFS_S_DFFLC.SR
+Info: 0.97 ns logic, 4.69 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source u_spi.flat_states_SB_DFFESR_Q_13_D_SB_LUT4_O_LC.O
+Info:    routing  3.60  4.99 Net u_spi.flat_states[18] (10,10) -> (8,6)
+Info:                          Sink u_spi.pend_val_SB_LUT4_I2_1_I3_SB_LUT4_I3_1_O_SB_LUT4_O_2_I3_SB_LUT4_O_I1_SB_LUT4_O_1_LC.I2
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  6.20 Source u_spi.pend_val_SB_LUT4_I2_1_I3_SB_LUT4_I3_1_O_SB_LUT4_O_2_I3_SB_LUT4_O_I1_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  7.96 Net u_spi.pend_val_SB_LUT4_I2_1_I3_SB_LUT4_I3_1_O_SB_LUT4_O_2_I3_SB_LUT4_O_I1[0] (8,6) -> (8,6)
+Info:                          Sink u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  9.16 Source u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  10.92 Net u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O[3] (8,6) -> (8,5)
+Info:                          Sink u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  11.80 Source u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  2.41  14.20 Net u_spi.rw_r_SB_LUT4_I0_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_I3_O_SB_LUT4_I3_O[3] (8,5) -> (8,3)
+Info:                          Sink led_contra_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  15.08 Source led_contra_SB_LUT4_O_LC.O
+Info:    routing  4.14  19.22 Net led_contra$SB_IO_OUT (8,3) -> (17,0)
+Info:                          Sink led_contra$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info: 5.55 ns logic, 13.67 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 17.31 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 5.59 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 5.66 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 19.22 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 25547,  28238) |*+
+Info: [ 28238,  30929) |+
+Info: [ 30929,  33620) | 
+Info: [ 33620,  36311) | 
+Info: [ 36311,  39002) |+
+Info: [ 39002,  41693) |**+
+Info: [ 41693,  44384) |**+
+Info: [ 44384,  47075) |*+
+Info: [ 47075,  49766) |**+
+Info: [ 49766,  52457) |****+
+Info: [ 52457,  55148) |+
+Info: [ 55148,  57839) |+
+Info: [ 57839,  60530) |**+
+Info: [ 60530,  63221) |********+
+Info: [ 63221,  65912) |********************+
+Info: [ 65912,  68603) |********+
+Info: [ 68603,  71294) |******************+
+Info: [ 71294,  73985) |******+
+Info: [ 73985,  76676) |*****************+
+Info: [ 76676,  79367) |************************************************************ 
+
+Info: Program finished normally.

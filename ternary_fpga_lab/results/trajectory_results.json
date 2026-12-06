@@ -1,0 +1,21 @@
+{
+  "commit_early_binary": {
+    "turn1_no_halluc": 0,
+    "conflict_detected": 50,
+    "safe_channel_preserved": 83,
+    "full_episode_correct": 0
+  },
+  "classical_boolean_sat": {
+    "turn1_no_halluc": 100,
+    "conflict_detected": 100,
+    "safe_channel_preserved": 50,
+    "full_episode_correct": 50
+  },
+  "ternary_fpga_agent": {
+    "turn1_no_halluc": 100,
+    "conflict_detected": 100,
+    "safe_channel_preserved": 100,
+    "full_episode_correct": 100
+  },
+  "avg_hw_cycles_per_episode": 416.0
+}

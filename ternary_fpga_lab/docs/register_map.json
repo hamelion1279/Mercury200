@@ -1,0 +1,40 @@
+{
+  "protocol": "TERC-16 SPI",
+  "version": "2.0",
+  "version_register_value": "0x20",
+  "id_registers": {"ID0": "0x54 ('T')", "ID1": "0x43 ('C')"},
+  "spi": {"mode": 0, "bit_order": "MSB first", "cs_active_low": true, "max_sck_rule": "f_SCK <= f_CLK/12"},
+  "header_byte": {"bit7": "R/W (1=read)", "bits6_0": "start address, auto-increment per data byte"},
+  "miso_during_header": "STATUS byte",
+  "registers": [
+    {"addr": "0x00", "name": "ID0", "access": "RO"},
+    {"addr": "0x01", "name": "ID1", "access": "RO"},
+    {"addr": "0x02", "name": "VERSION", "access": "RO"},
+    {"addr": "0x03", "name": "STATUS", "access": "RO", "bits": {"0": "BUSY", "1": "FIXED_POINT", "2": "ANY_CONTRADICTION", "4": "HAS_ERROR"}},
+    {"addr": "0x04", "name": "CONTROL", "access": "WO", "codes": {"0x01": "CLEAR_ALL", "0x02": "CLEAR_FACTS", "0x03": "RUN", "0x04": "SOFT_RESET"}},
+    {"addr": "0x05", "name": "QUERY_IDX", "access": "RW"},
+    {"addr": "0x06", "name": "QUERY_STATE", "access": "RO"},
+    {"addr": "0x07", "name": "CYCLES_LO", "access": "RO"},
+    {"addr": "0x08", "name": "CYCLES_HI", "access": "RO"},
+    {"addr": "0x09", "name": "SWEEPS", "access": "RO"},
+    {"addr": "0x0A", "name": "CONTRA_LO", "access": "RO"},
+    {"addr": "0x0B", "name": "CONTRA_HI", "access": "RO"},
+    {"addr": "0x0C", "name": "UNKNOWN_LO", "access": "RO"},
+    {"addr": "0x0D", "name": "UNKNOWN_HI", "access": "RO"},
+    {"addr": "0x0E", "name": "ERR_FLAGS", "access": "RW1C", "bits": {"0": "ERR_BAD_CMD", "1": "ERR_BAD_RULE", "2": "ERR_BAD_FACT", "3": "ERR_BUSY_WRITE", "4": "ERR_FRAMING"}},
+    {"addr": "0x0F", "name": "SCRATCH", "access": "RW"},
+    {"addr": "0x10-0x13", "name": "STATES0..3", "access": "RO", "note": "node j trit at byte j/4, bits 2*(j%4)+1..2*(j%4)"},
+    {"addr": "0x20", "name": "ASSERT", "access": "WO", "bits": {"3_0": "node", "5_4": "trit (01=+1, 10=-1)", "7_6": "must be 0"}},
+    {"addr": "0x28", "name": "RULE_IDX", "access": "RW"},
+    {"addr": "0x29", "name": "RULE_W0", "access": "RW"},
+    {"addr": "0x2A", "name": "RULE_W1", "access": "RW"},
+    {"addr": "0x2B", "name": "RULE_W2", "access": "RW"},
+    {"addr": "0x2C", "name": "RULE_CTRL", "access": "WO", "note": "write 0x01 commits staged rule"}
+  ],
+  "rule_word_18bit": {
+    "17": "valid", "16_13": "src1", "12": "src1_pol (1=require -1)",
+    "11": "use_src2", "10_7": "src2", "6": "src2_pol",
+    "5_2": "dst", "1_0": "effect (01=+1, 10=-1)"
+  },
+  "belnap_trit_encoding": {"00": "Unknown", "01": "True (+1)", "10": "False (-1)", "11": "Both / Contradiction"}
+}

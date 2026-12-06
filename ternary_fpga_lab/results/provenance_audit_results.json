@@ -1,0 +1,221 @@
+{
+  "scope": "Synthetic drifted declared graph vs independent reference description; rail fault scenarios (150 fault / 100 clean, identical seeds before/after). Human review is simulated by explicit approve() calls with named approver and evidence references; the workflow guarantees (no approval -> no change; correlation needs physical evidence) are enforced by ProvenanceStore, not by reviewer discipline.",
+  "summary": {
+    "recall": {
+      "missing_found": 5,
+      "missing_planted": 5,
+      "extra_found": 1,
+      "extra_planted": 1,
+      "conflict_found": 1,
+      "conflict_planted": 1
+    },
+    "findings_by_kind": {
+      "MISSING_COMPONENT": 2,
+      "MISSING_DEPENDENCY": 5,
+      "MECHANISM_CONFLICT": 1,
+      "EXTRA_DEPENDENCY": 1,
+      "UNSURVEYED_SOURCE": 1
+    },
+    "correlation_approval_blocked_without_evidence": true,
+    "assessments": {
+      "THOUGHT_vs_IMAGE_declared": [
+        "INDEPENDENT",
+        null
+      ],
+      "THOUGHT_vs_IMAGE_after_flag_suspect": [
+        "UNKNOWN",
+        "UNKNOWN_CONFLICTING"
+      ],
+      "THOUGHT_vs_IMAGE_reconciled": [
+        "DEPENDENT",
+        [
+          [
+            "INPUT_MODULE",
+            "SIGNAL_PATH"
+          ],
+          [
+            "RAIL24",
+            "POWER"
+          ]
+        ]
+      ],
+      "THOUGHT_vs_AUX_declared": [
+        "UNKNOWN",
+        "UNKNOWN_UNSURVEYED"
+      ],
+      "THOUGHT_vs_AUX_reconciled": [
+        "DEPENDENT",
+        [
+          [
+            "RAIL24",
+            "POWER"
+          ]
+        ]
+      ]
+    },
+    "decisions_fault": {
+      "before": {
+        "exact_pct": 13.3,
+        "harmful_pct": 41.3,
+        "abstain_pct": 45.3
+      },
+      "after": {
+        "exact_pct": 0.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 100.0
+      }
+    },
+    "decisions_clean": {
+      "before": {
+        "exact_pct": 48.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 52.0
+      },
+      "after": {
+        "exact_pct": 0.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 100.0
+      }
+    },
+    "rail_hypothesis_named_pct": {
+      "before": 0.0,
+      "after": 99.3
+    },
+    "graph_version_after": 12,
+    "history_entries": 11
+  },
+  "history": [
+    {
+      "version": 2,
+      "proposal_id": "PROP-LOG1",
+      "action": "FLAG_SUSPECT",
+      "subject": "",
+      "component": "",
+      "mechanism": "",
+      "basis_type": "OBSERVED_CORRELATION",
+      "basis_ref": "co-failure log: 47/50 joint temp excursions",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": "cabinet inspection ELC-221: both PSUs on one rail"
+    },
+    {
+      "version": 3,
+      "proposal_id": "PROP-001",
+      "action": "ADD_EDGE",
+      "subject": "PSU_A",
+      "component": "RAIL24",
+      "mechanism": "POWER",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 4,
+      "proposal_id": "PROP-002",
+      "action": "ADD_EDGE",
+      "subject": "PSU_B",
+      "component": "RAIL24",
+      "mechanism": "POWER",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 5,
+      "proposal_id": "PROP-003",
+      "action": "ADD_EDGE",
+      "subject": "S_AUX",
+      "component": "PSU_B",
+      "mechanism": "POWER",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 6,
+      "proposal_id": "PROP-004",
+      "action": "ADD_EDGE",
+      "subject": "S_B",
+      "component": "INPUT_MODULE",
+      "mechanism": "SIGNAL_PATH",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 7,
+      "proposal_id": "PROP-005",
+      "action": "ADD_EDGE",
+      "subject": "S_TEL",
+      "component": "GATEWAY",
+      "mechanism": "NETWORK",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 8,
+      "proposal_id": "PROP-006",
+      "action": "CHANGE_MECHANISM",
+      "subject": "S_TEL",
+      "component": "INPUT_MODULE",
+      "mechanism": "SIGNAL_PATH",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 9,
+      "proposal_id": "PROP-007",
+      "action": "REMOVE_EDGE",
+      "subject": "S_B",
+      "component": "CAL_PROC",
+      "mechanism": "CALIBRATION",
+      "basis_type": "DOCUMENTATION",
+      "basis_ref": "reference_description",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 10,
+      "proposal_id": "PROP-SURV0",
+      "action": "MARK_SURVEYED",
+      "subject": "S_TEL",
+      "component": "",
+      "mechanism": "",
+      "basis_type": "MANUAL",
+      "basis_ref": "re-survey ticket 40",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 11,
+      "proposal_id": "PROP-SURV1",
+      "action": "MARK_SURVEYED",
+      "subject": "S_B",
+      "component": "",
+      "mechanism": "",
+      "basis_type": "MANUAL",
+      "basis_ref": "re-survey ticket 41",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    },
+    {
+      "version": 12,
+      "proposal_id": "PROP-SURV2",
+      "action": "MARK_SURVEYED",
+      "subject": "S_AUX",
+      "component": "",
+      "mechanism": "",
+      "basis_type": "MANUAL",
+      "basis_ref": "re-survey ticket 42",
+      "approved_by": "eng.ivanov",
+      "physical_evidence_ref": null
+    }
+  ]
+}

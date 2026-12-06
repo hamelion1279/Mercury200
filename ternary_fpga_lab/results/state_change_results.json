@@ -1,0 +1,57 @@
+{
+  "scope": "Paired counterfactuals: identical text per scenario, only external tracker state varies. Frozen tiny encoder (no Qwen3 weights in sandbox). Action labels are scenario intent; controller is a separate symbolic reference.",
+  "aux_preservation_pct": 100.0,
+  "systems": {
+    "router_epi": {
+      "action_acc_pct": 100.0,
+      "per_variant_pct": {
+        "A_no_update": 100.0,
+        "B_decisive": 100.0,
+        "C_conflict": 100.0,
+        "D_sensor_fault": 100.0
+      },
+      "ask_node_f1_on_A": 0.0,
+      "repass_acc_pct": 100.0,
+      "paired_decision_sensitivity": 1.0
+    },
+    "router_no_epi": {
+      "action_acc_pct": 25.0,
+      "per_variant_pct": {
+        "A_no_update": 100.0,
+        "B_decisive": 0.0,
+        "C_conflict": 0.0,
+        "D_sensor_fault": 0.0
+      },
+      "ask_node_f1_on_A": 0.0,
+      "repass_acc_pct": 50.0,
+      "paired_decision_sensitivity": 0.0
+    },
+    "router_epi_shuffled_at_test": {
+      "action_acc_pct": 0.0,
+      "per_variant_pct": {
+        "A_no_update": 0.0,
+        "B_decisive": 0.0,
+        "C_conflict": 0.0,
+        "D_sensor_fault": 0.0
+      },
+      "ask_node_f1_on_A": 0.0,
+      "repass_acc_pct": 50.0,
+      "paired_decision_sensitivity": 1.0
+    },
+    "controller_symbolic": {
+      "action_acc_pct": 100.0,
+      "ask_exact_match_on_A_pct": 100.0,
+      "note": "deterministic EpistemicController vs scenario intent (not trained). The learned ask-head gets F1=0 from pooled features (node identity is not recoverable from a pooled vector); exact ask lists are a symbolic controller output, not something the router should have to learn."
+    },
+    "constant_continue_baseline_pct": 25.0
+  },
+  "latency": {
+    "router_cpu_median_ms_batch1_this_machine": 0.0483,
+    "fpga_rtl": {
+      "median_hw_clk_cycles_update_to_fixpoint": 384.0,
+      "median_cxxrtl_python_call_us": 170.2,
+      "estimated_silicon_us_at_17p31mhz": 22.18,
+      "note": "CXXRTL is RTL simulation; silicon time is cycles / estimated Fmax from stage 2 (not a board measurement)."
+    }
+  }
+}

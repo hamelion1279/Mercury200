@@ -1,0 +1,41 @@
+{
+  "design": "terc16_ice40_top (terc16_spi_regs + terc16_bram_core, NUM_RULES=32)",
+  "target": "Lattice iCE40UP5K-SG48, reference board iCEBreaker (12 MHz oscillator)",
+  "tools": "Yosys 0.71 (yowasp-yosys), nextpnr-ice40 0.11.1 (yowasp), icepack (yowasp)",
+  "terminology_note": "All frequencies/utilisation below are synthesis place-and-route estimates from nextpnr with a 12 MHz constraint. Nothing here was measured on physical silicon in this environment.",
+  "pnr_constraint_mhz": 12.0,
+  "pnr_result": {
+    "icestorm_lc_used": 1227,
+    "icestorm_lc_total": 5280,
+    "icestorm_lc_pct": 23.2,
+    "icestorm_ram_used": 2,
+    "icestorm_ram_total": 30,
+    "sb_io_used": 8,
+    "sb_io_total": 39,
+    "sb_gb_used": 3,
+    "estimated_fmax_mhz_clk_domain": 17.31,
+    "constraint_met": true,
+    "log": "ternary_fpga_lab/results/pnr_icebreaker_spi.log"
+  },
+  "standalone_synth_ice40_cells": {
+    "terc16_spi_regs_incl_core": {"SB_LUT4": 1121, "SB_RAM40_4K": 2, "SB_CARRY": 38, "DFF_total": 177, "note": "synth_ice40 stat, no board IO; file results/stat_spi_regs.txt"},
+    "terc16_bram_core_only_v1_measurement": {"SB_LUT4": 726, "SB_RAM40_4K": 2, "note": "previous stage measurement, core without any host interface"},
+    "terc16_core_parallel_crossbar_v1": {"SB_LUT4": 10264, "SB_RAM40_4K": 0, "note": "previous stage; does not fit UP5K together with a host wrapper"}
+  },
+  "derived_costs": {
+    "spi_register_interface_lut4_approx": 395,
+    "spi_register_interface_note": "1121 (spi_regs+core) - 726 (core alone); synthesis-boundary dependent, treat as approximate",
+    "board_top_pnr_lc_incl_io": 1227
+  },
+  "bitstream": {
+    "file": "ternary_fpga_lab/results/terc16_icebreaker.bin",
+    "bytes": 104090,
+    "programmer": "iceprog (iCEBreaker on-board FT2232H) - not executed here, no board attached"
+  },
+  "spi_link_rtl_test": {
+    "runner": "ternary_fpga_lab/sim/test_spi_link.py against Yosys CXXRTL model build_hw/libterc16_spi.so",
+    "checks_passed": 27,
+    "checks_failed": 0,
+    "sample_waveform": "ternary_fpga_lab/results/spi_id_trace.vcd"
+  }
+}

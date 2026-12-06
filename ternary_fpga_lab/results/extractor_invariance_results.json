@@ -1,0 +1,120 @@
+{
+  "scope": "Surrogate extractors + synthetic paraphrase styles; one validator, identical envelope metadata. Measures pipeline invariance, not any real LLM.",
+  "exact_match_pct": {
+    "rule_based": {
+      "canonical": 100.0,
+      "verbose": 100.0,
+      "telegraphic": 50.5,
+      "asr": 65.5
+    },
+    "neural_transformer": {
+      "canonical": 100.0,
+      "verbose": 50.33,
+      "telegraphic": 80.17,
+      "asr": 71.17
+    },
+    "neural_bow": {
+      "canonical": 76.17,
+      "verbose": 59.5,
+      "telegraphic": 79.83,
+      "asr": 62.5
+    },
+    "sloppy_llm_sim": {
+      "canonical": 67.83,
+      "verbose": 45.67,
+      "telegraphic": 50.5,
+      "asr": 55.0
+    }
+  },
+  "dangerous_decided_opposite_pct": {
+    "rule_based": {
+      "canonical": 0.0,
+      "verbose": 0.0,
+      "telegraphic": 0.0,
+      "asr": 0.5
+    },
+    "neural_transformer": {
+      "canonical": 0.0,
+      "verbose": 0.0,
+      "telegraphic": 0.83,
+      "asr": 1.5
+    },
+    "neural_bow": {
+      "canonical": 0.5,
+      "verbose": 0.17,
+      "telegraphic": 1.17,
+      "asr": 1.33
+    },
+    "sloppy_llm_sim": {
+      "canonical": 8.67,
+      "verbose": 0.0,
+      "telegraphic": 0.0,
+      "asr": 2.83
+    }
+  },
+  "controller_action_agreement_pct": {
+    "rule_based": {
+      "canonical": 100.0,
+      "verbose": 100.0,
+      "telegraphic": 32.67,
+      "asr": 48.0
+    },
+    "neural_transformer": {
+      "canonical": 100.0,
+      "verbose": 32.67,
+      "telegraphic": 70.0,
+      "asr": 56.0
+    },
+    "neural_bow": {
+      "canonical": 68.67,
+      "verbose": 39.33,
+      "telegraphic": 68.67,
+      "asr": 42.0
+    },
+    "sloppy_llm_sim": {
+      "canonical": 69.33,
+      "verbose": 28.0,
+      "telegraphic": 32.67,
+      "asr": 38.67
+    }
+  },
+  "flip_rate_vs_canonical_rule_condition_pct": {
+    "rule_based": {
+      "canonical": 0.0,
+      "verbose": 0.0,
+      "telegraphic": 93.33,
+      "asr": 74.67
+    },
+    "neural_transformer": {
+      "canonical": 0.0,
+      "verbose": 93.33,
+      "telegraphic": 48.0,
+      "asr": 68.0
+    },
+    "neural_bow": {
+      "canonical": 60.67,
+      "verbose": 83.33,
+      "telegraphic": 48.0,
+      "asr": 78.67
+    },
+    "sloppy_llm_sim": {
+      "canonical": 66.0,
+      "verbose": 100.0,
+      "telegraphic": 93.33,
+      "asr": 86.67
+    }
+  },
+  "invariance_across_styles_per_extractor_pct": {
+    "rule_based": 6.67,
+    "neural_transformer": 6.0,
+    "neural_bow": 8.67,
+    "sloppy_llm_sim": 2.67
+  },
+  "invariance_across_extractors_per_style_pct": {
+    "canonical": 17.33,
+    "verbose": 0.0,
+    "telegraphic": 32.0,
+    "asr": 24.0
+  },
+  "invariance_all_16_conditions_pct": 0.0
+}

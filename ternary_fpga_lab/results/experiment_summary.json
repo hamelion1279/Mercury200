@@ -1,0 +1,141 @@
+{
+  "systems": {
+    "s1": {
+      "label": "Pure Neural Transformer (Forced ±1)",
+      "by_category_pct": {
+        "deducible_true": 54.0,
+        "deducible_false": 71.0,
+        "unknown_gap": 0.0,
+        "contradiction_trap": 0.0
+      },
+      "overall_acc_pct": 31.25,
+      "hallucination_rate_pct": 100.0
+    },
+    "s2": {
+      "label": "Neural Transformer + Confidence Abstain",
+      "by_category_pct": {
+        "deducible_true": 27.0,
+        "deducible_false": 44.0,
+        "unknown_gap": 44.0,
+        "contradiction_trap": 0.0
+      },
+      "overall_acc_pct": 28.75,
+      "hallucination_rate_pct": 63.5
+    },
+    "s3": {
+      "label": "LM + Classical Boolean Engine (2-Valued)",
+      "by_category_pct": {
+        "deducible_true": 100.0,
+        "deducible_false": 100.0,
+        "unknown_gap": 100.0,
+        "contradiction_trap": 0.0
+      },
+      "overall_acc_pct": 75.0,
+      "hallucination_rate_pct": 50.0
+    },
+    "s4": {
+      "label": "Hybrid LM + Ternary FPGA Core (TERC-16)",
+      "by_category_pct": {
+        "deducible_true": 100.0,
+        "deducible_false": 100.0,
+        "unknown_gap": 100.0,
+        "contradiction_trap": 100.0
+      },
+      "overall_acc_pct": 100.0,
+      "hallucination_rate_pct": 0.0
+    },
+    "s5": {
+      "label": "Noisy LM (3% err) + Ternary FPGA Core",
+      "by_category_pct": {
+        "deducible_true": 89.0,
+        "deducible_false": 85.0,
+        "unknown_gap": 100.0,
+        "contradiction_trap": 73.0
+      },
+      "overall_acc_pct": 86.75,
+      "hallucination_rate_pct": 13.0
+    }
+  },
+  "hardware": {
+    "target_fpga": "Lattice iCE40UP5K-SG48 (Fomu / fpgas.online)",
+    "lut4_used": 758,
+    "lut4_total": 5280,
+    "lut4_pct": 14.36,
+    "bram_used": 2,
+    "bram_total": 30,
+    "fmax_mhz": 17.35,
+    "avg_inference_clk_cycles": 184.2,
+    "avg_bram_sweep_passes": 2.88,
+    "real_silicon_latency_us_at_fmax": 10.61,
+    "cxxrtl_sim_call_us": 226.95,
+    "paraconsistent_contradiction_footprint_pct": 62.5,
+    "classical_explosion_footprint_pct": 100.0
+  },
+  "active_inquiry": {
+    "unknown_tasks_total": 100,
+    "resolved_in_1_targeted_question": 84,
+    "avg_extra_hw_cycles": 214.4
+  },
+  "train_curve": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7269,
+      "val_deducible_acc": 0.586
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.595,
+      "val_deducible_acc": 0.748
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4529,
+      "val_deducible_acc": 0.772
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4003,
+      "val_deducible_acc": 0.794
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3697,
+      "val_deducible_acc": 0.772
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.379,
+      "val_deducible_acc": 0.832
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.357,
+      "val_deducible_acc": 0.84
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3208,
+      "val_deducible_acc": 0.844
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2941,
+      "val_deducible_acc": 0.882
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2857,
+      "val_deducible_acc": 0.858
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3135,
+      "val_deducible_acc": 0.844
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.284,
+      "val_deducible_acc": 0.87
+    }
+  ]
+}

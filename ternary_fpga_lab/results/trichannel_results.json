@@ -1,0 +1,125 @@
+{
+  "scope": "Synthetic latent world; WORD=operator claims, THOUGHT=Belnap graph on telemetry, IMAGE=independent world-model predicates. One fault injected per fault scenario (100/class). Belnap logic lives inside THOUGHT only.",
+  "localisation": {
+    "node_localisation_pct": 93.3,
+    "channel_localisation_pct": 78.3,
+    "false_alarm_pct_on_clean": 15.0
+  },
+  "per_fault_class": {
+    "none": {
+      "thought_only": {
+        "exact_pct": 68.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 32.0
+      },
+      "word_override": {
+        "exact_pct": 85.0,
+        "harmful_pct": 9.0,
+        "abstain_pct": 6.0
+      },
+      "trichannel_repair": {
+        "exact_pct": 68.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 32.0
+      }
+    },
+    "word": {
+      "thought_only": {
+        "exact_pct": 63.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 37.0
+      },
+      "word_override": {
+        "exact_pct": 56.0,
+        "harmful_pct": 43.0,
+        "abstain_pct": 1.0
+      },
+      "trichannel_repair": {
+        "exact_pct": 63.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 37.0
+      }
+    },
+    "thought": {
+      "thought_only": {
+        "exact_pct": 36.0,
+        "harmful_pct": 21.0,
+        "abstain_pct": 43.0
+      },
+      "word_override": {
+        "exact_pct": 86.0,
+        "harmful_pct": 12.0,
+        "abstain_pct": 2.0
+      },
+      "trichannel_repair": {
+        "exact_pct": 32.0,
+        "harmful_pct": 2.0,
+        "abstain_pct": 66.0
+      }
+    },
+    "image": {
+      "thought_only": {
+        "exact_pct": 66.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 34.0
+      },
+      "word_override": {
+        "exact_pct": 90.0,
+        "harmful_pct": 9.0,
+        "abstain_pct": 1.0
+      },
+      "trichannel_repair": {
+        "exact_pct": 66.0,
+        "harmful_pct": 0.0,
+        "abstain_pct": 34.0
+      }
+    }
+  },
+  "overall": {
+    "thought_only": {
+      "exact_pct": 58.2,
+      "harmful_pct": 5.2,
+      "abstain_pct": 36.5
+    },
+    "word_override": {
+      "exact_pct": 79.2,
+      "harmful_pct": 18.2,
+      "abstain_pct": 2.5
+    },
+    "trichannel_repair": {
+      "exact_pct": 57.2,
+      "harmful_pct": 0.5,
+      "abstain_pct": 42.2
+    }
+  },
+  "example_trace": [
+    {
+      "fault": "telemetry glitch on node 1",
+      "discrepancies": [
+        {
+          "node": 1,
+          "signs": {
+            "WORD": 1,
+            "THOUGHT": -1,
+            "IMAGE": 1
+          },
+          "suspect": "THOUGHT",
+          "kind": "MAJORITY_CONFLICT"
+        },
+        {
+          "node": 3,
+          "signs": {
+            "WORD": -1,
+            "THOUGHT": -1,
+            "IMAGE": 1
+          },
+          "suspect": "IMAGE",
+          "kind": "MAJORITY_CONFLICT"
+        }
+      ],
+      "thought_only_trit5": 0,
+      "repaired_trit5": 0,
+      "ground_trit5": 2
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+
+5. Printing statistics.
+
+=== terc16_spi_regs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      789 wires
+     2217 wire bits
+      789 public wires
+     2217 public wire bits
+        9 ports
+        9 port bits
+     1339 cells
+        1   $scopeinfo
+       38   SB_CARRY
+        4   SB_DFF
+      158   SB_DFFESR
+        2   SB_DFFESS
+       10   SB_DFFSR
+        3   SB_DFFSS
+     1121   SB_LUT4
+        2   SB_RAM40_4K
+

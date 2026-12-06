@@ -1,0 +1,51 @@
+{
+  "scope": "Synthetic drifted graph + rail faults (stage 11 setup). Determined value = Belnap graph output; certification = >=2 certified voices on load-bearing premises under the graph version in force. Human review simulated by explicit approvals.",
+  "summary": {
+    "phase1_v1_drifted": {
+      "decision_accuracy_decided_pct": 53.3,
+      "certification_coverage_pct": 78.0,
+      "certified_accuracy_pct": 54.3,
+      "n_decided": 182
+    },
+    "phase3_v12_reconciled": {
+      "decision_accuracy_decided_pct": 53.3,
+      "certification_coverage_pct": 0.0,
+      "certified_accuracy_pct": 0.0,
+      "n_decided": 182
+    },
+    "registered_decisions": 250,
+    "certified_at_v1": 195,
+    "fate_of_v1_certified_after_reconciliation": {
+      "invalidated_wrong (false certification caught)": 64,
+      "invalidated_right (stale but correct)": 131
+    },
+    "invalidated_share_of_certified_pct": 100.0,
+    "restored_after_rollback_pct": 100.0,
+    "graph_version_reconciled": 12,
+    "graph_version_after_rollback": 13,
+    "example_explanation": [
+      {
+        "version": 1,
+        "from": null,
+        "to": "CERTIFIED",
+        "cert_id": "CERT-0002",
+        "reason": "registered; certified under this graph version"
+      },
+      {
+        "version": 2,
+        "from": "CERTIFIED",
+        "to": "CERTIFICATION_INVALIDATED_BY_MODEL_CHANGE",
+        "cert_id": null,
+        "reason": "model change at v2 (ADD_EDGE); basis changed (removed [], added [\"('EDGE', 'PSU_A', 'RAIL24', 'POWER')\"])"
+      },
+      {
+        "version": 13,
+        "from": "CERTIFICATION_INVALIDATED_BY_MODEL_CHANGE",
+        "to": "CERTIFIED",
+        "cert_id": "CERT-0197",
+        "reason": "model change at v13 (ROLLBACK); certification (re)established under current model; new certificate CERT-0197"
+      }
+    ],
+    "example_decision": "D1"
+  }
+}
